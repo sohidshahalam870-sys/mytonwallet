@@ -197,7 +197,7 @@
     "tonapi-sdk-js": "^2.0.23",
     "typescript": "5.8.3",
     "typescript-eslint": "8.56.0",
-    "vite": "8.3.5"
+    "vite": "8.3.7"
   },
   "dependencies": {
     "@ledgerhq/hw-transport-webhid": "6.30.0",
